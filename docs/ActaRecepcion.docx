@@ -1,22 +1,31 @@
-# Acta Recepcion
+# Seguros Futuro C.A. de R.L.
 
-## Título: Generar Reporte Ticket
+## Acta de Recepción de Ticket
 
-### Descripción:
-Este método se utiliza para generar un reporte de ticket en una aplicación de gestión.
+---
 
-### Código C#:
-```csharp
-public class ReportGenerator {
-    public void GenerarReporteTicket(int ticketId) {
-        // Lógica para generar el reporte basado en el ticket ID
-        var ticket = ObtenerTicket(ticketId);
-        if(ticket != null) {
-            // Generar el reporte
-            var reporte = CrearReporte(ticket);
-            // Exportar a formato deseado
-            ExportarReporte(reporte);
-        }
-    }
-}
-```
+### Ticket Data
+| Field       | Details        |
+|-------------|----------------|
+| **Number**  | [Insert Ticket Number]  |
+| **Date**    | 2026-02-26 16:03:48  |
+| **User**    | [Insert User Name]  |
+| **System**  | [Insert System Name]  |
+| **Type**    | [Insert Ticket Type]  |
+| **Priority**| [Insert Ticket Priority]  |
+| **Description**| [Insert Ticket Description]  |
+
+---
+
+### Observations
+[Insert any Observations Here]
+
+---
+
+### Signature
+
+_____________________________________
+
+[Insert Name]  
+[Position]  
+Seguros Futuro C.A. de R.L.
