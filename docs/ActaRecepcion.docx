@@ -1,0 +1,22 @@
+# Acta Recepcion
+
+## Título: Generar Reporte Ticket
+
+### Descripción:
+Este método se utiliza para generar un reporte de ticket en una aplicación de gestión.
+
+### Código C#:
+```csharp
+public class ReportGenerator {
+    public void GenerarReporteTicket(int ticketId) {
+        // Lógica para generar el reporte basado en el ticket ID
+        var ticket = ObtenerTicket(ticketId);
+        if(ticket != null) {
+            // Generar el reporte
+            var reporte = CrearReporte(ticket);
+            // Exportar a formato deseado
+            ExportarReporte(reporte);
+        }
+    }
+}
+```
